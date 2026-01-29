@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:5000/api";
+const API_BASE = "https://flipr-project-pkyd.onrender.com/api";
 
 /* ---------- Landing Page ---------- */
 
@@ -12,7 +12,7 @@ async function loadProjects() {
   data.forEach(p => {
     list.innerHTML += `
       <div class="card">
-        <img src="http://127.0.0.1:5000/uploads/${p.image}">
+<img src="https://flipr-project-pkyd.onrender.com/uploads/${p.image}">
         <h3>${p.name}</h3>
         <p>${p.description}</p>
         <button>Read More</button>
