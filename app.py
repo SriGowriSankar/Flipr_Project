@@ -10,6 +10,7 @@ CORS(app)
 DATA_PATH = "."
 DATABASE = "database.db"
 UPLOAD_FOLDER = "uploads"
+FRONTEND_FOLDER = "frontend"
 
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 app.config["UPLOAD_FOLDER"] = UPLOAD_FOLDER
@@ -60,6 +61,25 @@ def init_db():
 
     conn.commit()
     conn.close()
+
+
+# ---------- FRONTEND ROUTES ----------
+@app.route("/")
+def serve_frontend():
+    # Landing Page
+    return send_from_directory(FRONTEND_FOLDER, "index.html")
+
+
+@app.route("/admin")
+def serve_admin():
+    # Admin Panel
+    return send_from_directory(FRONTEND_FOLDER, "admin.html")
+
+
+@app.route("/<path:path>")
+def serve_static(path):
+    # For CSS, JS, images, etc.
+    return send_from_directory(FRONTEND_FOLDER, path)
 
 
 # ---------- IMAGE ACCESS ----------
