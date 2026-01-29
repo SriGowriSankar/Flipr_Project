@@ -7,9 +7,9 @@ app = Flask(__name__)
 CORS(app)
 
 # ---------- CONFIG ----------
-DATA_PATH = "/opt/render/project/src/data"
-DATABASE = os.path.join(DATA_PATH, "database.db")
-UPLOAD_FOLDER = os.path.join(DATA_PATH, "uploads")
+DATA_PATH = "."
+DATABASE = "database.db"
+UPLOAD_FOLDER = "uploads"
 
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 app.config["UPLOAD_FOLDER"] = UPLOAD_FOLDER
