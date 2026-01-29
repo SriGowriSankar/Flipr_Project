@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flipr Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Consultation, Design & Marketing</h1>
+  <p>We help your business grow digitally</p>
+</header>
+
+<section>
+  <h2>Our Projects</h2>
+  <div class="grid" id="projectsList"></div>
+</section>
+
+<section>
+  <h2>Happy Clients</h2>
+  <div class="grid" id="clientsList"></div>
+</section>
+
+<section>
+  <h2>Get a Free Consultation</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <input type="text" id="mobile" placeholder="Mobile Number" required>
+    <input type="text" id="city" placeholder="City" required>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section class="newsletter">
+  <h2>Subscribe to our Newsletter</h2>
+  <input type="email" id="subEmail" placeholder="Enter your email">
+  <button onclick="subscribe()">Subscribe</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

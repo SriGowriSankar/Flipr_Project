@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Admin Dashboard</h1>
+</header>
+
+<div class="admin-container">
+
+  <div class="admin-box">
+    <h2>Add Project</h2>
+    <form id="projectForm" enctype="multipart/form-data">
+      <input type="text" name="name" placeholder="Project Name" required>
+      <input type="text" name="description" placeholder="Description" required>
+      <input type="file" name="image" required>
+      <button>Add Project</button>
+    </form>
+  </div>
+
+  <div class="admin-box">
+    <h2>Add Client</h2>
+    <form id="clientForm" enctype="multipart/form-data">
+      <input type="text" name="name" placeholder="Client Name" required>
+      <input type="text" name="description" placeholder="Description" required>
+      <input type="text" name="designation" placeholder="Designation" required>
+      <input type="file" name="image" required>
+      <button>Add Client</button>
+    </form>
+  </div>
+
+  <div class="admin-box">
+    <h2>Contact Submissions</h2>
+    <ul id="contactList"></ul>
+  </div>
+
+  <div class="admin-box">
+    <h2>Subscribed Emails</h2>
+    <ul id="subList"></ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
